@@ -51,8 +51,9 @@ All <N> must pass before completion. <EXTRA_GATE_CONDITION — e.g. concurrency 
 
 ## Documentation and handoff
 
+- Docs are dense and terse, no prose or narration. Only important information future agents can act on. Nothing that can go stale and can be found by reading the project's files.
 - `<PLAN_DOC>` is the human-authored source of truth for dated decisions and sequence; change it only deliberately when those decisions change. `TESTING.md` owns automated-test policy. Keep `CLAUDE.md` as an import only.
-- <STATUS_UNIT — e.g. phase, milestone> status reflects verified exit criteria, never intention. Ship documentation with behavior. Update `<ARCHITECTURE_DOC>` diagrams when <STRUCTURAL_FACTS_THAT_INVALIDATE_THEM> change. Keep README status, links, and measured counts current. Mention that changed diagrams need republishing; if a diagrams-only reviewer would be misled, the change is incomplete.
+- <STATUS_UNIT — e.g. phase, milestone> status reflects verified exit criteria, never intention. Ship documentation with behavior. Update `<ARCHITECTURE_DOC>` diagrams when <STRUCTURAL_FACTS_THAT_INVALIDATE_THEM> change. Keep README status and links current. Mention that changed diagrams need republishing; if a diagrams-only reviewer would be misled, the change is incomplete.
 - Keep commits cohesive and describe the changed invariant or responsibility, not a review round. Rename the branch if its cohesive scope changes.
 - Do not commit build artifacts, <PROJECT_ARTIFACT_PATHS>, temporary database/socket state, or worktree-specific configuration.
 - Before handoff, inspect the final diff and status for unrelated or temporary verification edits. Report ownership searches when they affected the design and report actual validation output.
