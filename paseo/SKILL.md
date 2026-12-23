@@ -1,5 +1,6 @@
 ---
 name: paseo
+disable-model-invocation: true
 description: "Spawn and manage durable coding agents through the Paseo CLI, especially parallel agents in isolated worktree workspaces. Use only when the user explicitly names and requests this skill."
 ---
 

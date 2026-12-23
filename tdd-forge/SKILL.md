@@ -1,5 +1,6 @@
 ---
 name: tdd-forge
+disable-model-invocation: true
 description: "Implement code changes with one primary author, one persistent independent correctness reviewer, and one persistent automated-test coverage reviewer using milestone-by-milestone RED/GREEN. Use only when the user explicitly names and requests this skill."
 ---
 

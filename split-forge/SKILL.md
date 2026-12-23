@@ -1,5 +1,6 @@
 ---
 name: split-forge
+disable-model-invocation: true
 description: "Implement a large change as several independently-scoped chunks running in parallel, with the main session model owning decomposition, cross-cutting concerns, and integration. Use only when the user explicitly names and requests this skill."
 ---
 

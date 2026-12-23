@@ -1,5 +1,6 @@
 ---
 name: create-issue
+disable-model-invocation: true
 description: "Generate a new GitHub issue to define what needs to be done. Use only when the user explicitly names and requests this skill."
 ---
 

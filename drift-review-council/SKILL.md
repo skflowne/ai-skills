@@ -1,5 +1,6 @@
 ---
 name: drift-review-council
+disable-model-invocation: true
 description: "Run a fixed six-expert panel that checks correctness and hunts AI-agent drift in a PR or branch: implementation-vs-intent, unnecessary scope, duplicated logic, bypassed shared modules, wrong seams, test accretion, and convention violations. Use only when the user explicitly names and requests this skill."
 ---
 

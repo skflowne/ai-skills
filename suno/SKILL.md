@@ -1,5 +1,6 @@
 ---
 name: suno
+disable-model-invocation: true
 description: Create, rewrite, and package songs for Suno, including style prompts, negative prompts, structured lyrics, vocal and production direction, instrumental briefs, and revisions based on generated results. Use when the user asks for a Suno-ready song, lyrics or music-generation prompts, translation of artist or track references into usable traits, an instrumental track, or help improving a song's rhythm, rhyme, structure, meaning, originality, vocal persona, production clarity, or generation consistency.
 ---
 

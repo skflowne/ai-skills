@@ -1,5 +1,6 @@
 ---
 name: fix-pr-comments
+disable-model-invocation: true
 description: "Handle fixes to a PR after review. Use only when the user explicitly names and requests this skill."
 ---
 

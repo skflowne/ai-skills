@@ -1,5 +1,6 @@
 ---
 name: pre-issue-implementation
+disable-model-invocation: true
 description: "Prepare a concrete, codebase-grounded implementation plan for an existing GitHub issue, simplify the plan by removing overengineering, and post the final plan to the issue with a Mermaid diagram. Use only when the user explicitly names and requests this skill."
 ---
 

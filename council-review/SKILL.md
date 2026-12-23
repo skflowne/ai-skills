@@ -1,5 +1,6 @@
 ---
 name: council-review
+disable-model-invocation: true
 description: "Use independent sub-agents as a panel of expert reviewers (correctness, UI/UX, architecture, security) in parallel, then aggregate and verify findings. Use only when the user explicitly names and requests this skill."
 ---
 

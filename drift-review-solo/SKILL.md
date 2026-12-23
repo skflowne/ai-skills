@@ -1,5 +1,6 @@
 ---
 name: drift-review-solo
+disable-model-invocation: true
 description: "Single-agent correctness-and-drift review using the same lenses and classification as drift-review-council, but reviewing directly instead of spawning a panel. Use only when the user explicitly names and requests this skill."
 ---
 

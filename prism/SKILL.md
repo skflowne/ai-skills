@@ -1,5 +1,6 @@
 ---
 name: prism
+disable-model-invocation: true
 description: "Research a topic with Explore, then transform the evidence into a polished, fully portable HTML report. Use only when the user explicitly names and requests this skill."
 ---
 

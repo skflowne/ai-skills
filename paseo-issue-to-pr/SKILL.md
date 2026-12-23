@@ -1,5 +1,6 @@
 ---
 name: paseo-issue-to-pr
+disable-model-invocation: true
 description: "Implement a GitHub issue through Paseo with Portolan Forge and CodeGraph evaluation, then run up to four autonomous drift-review-duo rounds with bounded fix dispatch before handing the PR to a human. Use only when the user explicitly names and requests this skill."
 ---
 

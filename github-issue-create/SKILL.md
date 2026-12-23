@@ -1,5 +1,6 @@
 ---
 name: github-issue-create
+disable-model-invocation: true
 description: "Create GitHub issues via gh CLI with a cross-platform helper script. Use only when the user explicitly names and requests this skill."
 ---
 

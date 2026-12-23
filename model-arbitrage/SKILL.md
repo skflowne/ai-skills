@@ -1,5 +1,6 @@
 ---
 name: model-arbitrage
+disable-model-invocation: true
 description: "Send one identical prompt to two model runs in parallel, then arbitrate their answers into a single final answer that attributes what came from whom and records what was discarded. Use only when the user explicitly names and requests this skill."
 ---
 
